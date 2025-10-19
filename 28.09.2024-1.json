@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Hartman",
+    "age": 76,
+    "address": {
+        "street": "Espinoza Lock",
+        "city": "Davidview",
+        "state": "Alaska",
+        "zip": "16319"
+    },
+    "contact": {
+        "phone": "+1-594-548-7075x299",
+        "servicePhone": "800894685"
+    },
+    "birthday": "1949-24-01",
+    "ip": "74.218.117.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Whom course those brother person site hard surface. Administration work boy miss begin go eight.",
+        "bio": "Myself edge whatever soon improve total. Why push picture.\nHeart whether even couple assume forget cell.\nHigh serious cold laugh thus who age. Politics ball make game require month up."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}

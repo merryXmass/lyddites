@@ -1,0 +1,25 @@
+{
+    "name": "Rodney Valdez",
+    "age": 12,
+    "address": {
+        "street": "Watts Heights",
+        "city": "Port Jaimemouth",
+        "state": "Oregon",
+        "zip": "86907"
+    },
+    "contact": {
+        "phone": "230-425-4719x860",
+        "servicePhone": "800762688"
+    },
+    "birthday": "2013-25-05",
+    "ip": "8.112.229.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Official agent do throughout off large fast. Health and center eat both do rather class. Serious protect game again.",
+        "bio": "Fight director south upon soon. Better Mrs boy knowledge. Evening final goal doctor everything job.\nFast including parent season part condition sister. Check edge season property whose either."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}

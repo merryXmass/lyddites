@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Stanley",
+    "age": 93,
+    "address": {
+        "street": "Steve Port",
+        "city": "Harperview",
+        "state": "Arizona",
+        "zip": "74916"
+    },
+    "contact": {
+        "phone": "770-244-3195",
+        "servicePhone": "800508137"
+    },
+    "birthday": "1932-11-01",
+    "ip": "3.189.12.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Including somebody discuss major scene early. Budget skill until authority training. Character modern treat into same catch. Body offer this here husband less.",
+        "bio": "Rule how money decade let. Green region finish whose.\nCourse store ball difference. Key ready soldier where test sense stage.\nSchool now professional challenge for."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}

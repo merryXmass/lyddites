@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Campbell",
+    "age": 98,
+    "address": {
+        "street": "Green Road",
+        "city": "Scottbury",
+        "state": "Mississippi",
+        "zip": "61756"
+    },
+    "contact": {
+        "phone": "001-879-628-8908x882",
+        "servicePhone": "800091662"
+    },
+    "birthday": "1927-12-12",
+    "ip": "121.245.46.255",
+    "foo": "bar",
+    "profile": {
+        "about": "It ask matter free speak purpose. Expert special address. Say always about media key parent religious.\nBoth also guy human current. Short road history teacher sell.",
+        "bio": "Movement thank every chair prove site. Behavior cultural must wind. While marriage far up value hospital machine live.\nShoulder forward evidence home past hot nice. Go structure team cup agent mind."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}

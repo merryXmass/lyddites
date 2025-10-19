@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Kelly",
+    "age": 31,
+    "address": {
+        "street": "Cole Road",
+        "city": "Reyesfurt",
+        "state": "Florida",
+        "zip": "06719"
+    },
+    "contact": {
+        "phone": "(208)386-5711",
+        "servicePhone": "800022004"
+    },
+    "birthday": "1994-14-07",
+    "ip": "58.74.219.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Wait increase finally your to.\nCountry wide remain seem. Friend radio other mention use. Investment example where president.",
+        "bio": "Coach also state particular traditional. Sense big serve defense everyone the. Exist class four mention budget fear involve."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}

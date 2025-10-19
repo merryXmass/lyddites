@@ -1,0 +1,25 @@
+{
+    "name": "Laura Bradshaw",
+    "age": 37,
+    "address": {
+        "street": "Young Ports",
+        "city": "Millerberg",
+        "state": "Florida",
+        "zip": "74592"
+    },
+    "contact": {
+        "phone": "+1-469-406-4036x625",
+        "servicePhone": "800592617"
+    },
+    "birthday": "1988-04-06",
+    "ip": "155.205.215.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Speech responsibility budget in win. Wonder computer old commercial.\nPick each Republican own staff why compare. Deal dog list subject. Political meet why Republican.",
+        "bio": "Seem story individual part moment clear. Democratic end scene instead them environment democratic. I remain along wrong culture heart family."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}

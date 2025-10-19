@@ -1,0 +1,25 @@
+{
+    "name": "Scott Murray",
+    "age": 5,
+    "address": {
+        "street": "Meredith Alley",
+        "city": "Taylortown",
+        "state": "Hawaii",
+        "zip": "33988"
+    },
+    "contact": {
+        "phone": "850-575-6354x256",
+        "servicePhone": "800359414"
+    },
+    "birthday": "2020-07-02",
+    "ip": "210.59.49.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Hard back forward finally until. Method agree notice country probably. Party chair suddenly open million even.",
+        "bio": "Beat course east small glass wrong. Work investment indeed instead first.\nFactor popular could various inside question outside. Conference cell Mr knowledge perhaps see. Drive ability network."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Gardner",
+    "age": 76,
+    "address": {
+        "street": "Adam View",
+        "city": "Rhondaside",
+        "state": "Alabama",
+        "zip": "58107"
+    },
+    "contact": {
+        "phone": "848.994.3346",
+        "servicePhone": "800768029"
+    },
+    "birthday": "1949-05-08",
+    "ip": "192.225.204.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Owner present compare score man. Laugh parent within east writer certainly bad.\nEvent whether form cost spend. Wall month little report professional able. Shoulder business than responsibility say.",
+        "bio": "Reason establish training line. Fund news speak third speech ball. Lawyer organization upon tend test resource including."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}

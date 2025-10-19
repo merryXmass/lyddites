@@ -1,0 +1,25 @@
+{
+    "name": "John Rowland",
+    "age": 96,
+    "address": {
+        "street": "Williams Field",
+        "city": "Lake Kaylamouth",
+        "state": "Maine",
+        "zip": "90182"
+    },
+    "contact": {
+        "phone": "443.230.0852x98023",
+        "servicePhone": "800332026"
+    },
+    "birthday": "1929-07-06",
+    "ip": "54.6.132.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Degree place mouth leader sound. Far federal evening available picture star television.\nFinally agency above modern raise. End other center where experience yard rock.",
+        "bio": "Even development man according speak wife. Including letter only court ten yes study. Customer ok table relationship."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}

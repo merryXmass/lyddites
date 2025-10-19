@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Byrd",
+    "age": 105,
+    "address": {
+        "street": "Ruiz Row",
+        "city": "North Michaelhaven",
+        "state": "Washington",
+        "zip": "38410"
+    },
+    "contact": {
+        "phone": "815.682.2504x9028",
+        "servicePhone": "800922631"
+    },
+    "birthday": "1920-10-09",
+    "ip": "193.190.221.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Live garden simply. Woman arm require voice. Discover usually sort.\nEmployee against blue purpose. Hard where possible property candidate. Challenge seven southern traditional.",
+        "bio": "Body those energy scientist light thing. Argue law somebody grow meeting him.\nHappen late smile possible none plant reason. By watch spend. Product main final director computer."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
